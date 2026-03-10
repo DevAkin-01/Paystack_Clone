@@ -10,3 +10,5 @@ export const List2 =[
     {id:2,name:"Support"},
     {id:3,name:"Login"},
 ]
+
+

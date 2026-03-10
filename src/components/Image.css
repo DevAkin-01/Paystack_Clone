@@ -1,0 +1,26 @@
+.img1c{
+  display: flex;
+  align-items: center;
+  width: 80%;
+  align-self: center;
+  gap: 50px;
+  flex: 1;
+  padding-bottom: 70px;
+  height: 100%;
+}
+.img3{
+  flex: 1;
+}
+
+.pimage{
+  height: 70vh;
+  width: 700px;
+}
+.img_text1{
+   height: 70vh;
+}
+.title1{
+  font-size: 36px;
+  color: black;
+  
+}

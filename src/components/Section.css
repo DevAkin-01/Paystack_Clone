@@ -1,5 +1,39 @@
-.main_sec{
-    background-color: yellow;
+.section_wrap{
+    background-image: url("/public/map.jpg.svg");
     height: 90vh;
     width: 100%;
+    display: grid;
+    justify-self: flex-end;
+    align-items: center;
+    padding-left: 70px;
+}
+.p1{
+  font-size: 50px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+.p2{
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+.btn2_wrap{
+  display: flex;
+  gap:10px;
+}
+.text_sec{
+    display: flex;
+    justify-content: space-between;
+
+}
+.trust_text{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+.watch_text{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  padding-bottom: 20px;
 }
