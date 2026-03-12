@@ -1,6 +1,11 @@
 import Header from './components/Header'
 import Section from "./components/Section"
 import Image from './components/Image'
+import Image2 from './components/Image2'
+import Images3 from './components/Images3'
+import Footer1 from "./components/Footer1"
+import Footer2 from './components/Footer2'
+
 import './App.css'
 
 function App() {
@@ -22,7 +27,7 @@ function App() {
         
      />
      <Image
-      image="./public/img2.jpg"
+      
       title="Enjoy phenomenal transaction success rates"
       paragraph="We automatically route payments through the most optimal channels, ensuring the highest transaction success rates in the market."
       items={[
@@ -32,6 +37,7 @@ function App() {
         "Verify the identity of customers"
          ]}        
         text="Paystack API quick start"
+        image="./public/img2.jpg"
      
      />
      <Image
@@ -41,6 +47,11 @@ function App() {
      paragraph2="Detailed reporting for accounting, reconciliation, and audits"
      text="Understand your customers’ purchase patterns and do easy reconciliations with a robust data Dashboard and easy exports."
      />
+     <Images3/>
+     <Image2/>
+     <Footer1/>
+     <Footer2/>
+   
     </>
   )
 }

@@ -3,16 +3,17 @@ import "./Image.css"
 
 function Image(props) {
   return (
+    <>
     <div className='img1c'>
         <div className='img3'>
           <img className='pimage' src={props.image} alt="" />
-        </div>
+        </div> 
     <div className='img_text1'>
       <h2 className='title1'>{props.title}</h2>
       <p>{props.paragraph}</p>
       <section>
        <ul className='list2'>
-            {props.items && props.items.map((item,index)=>(
+            {props.items?.map((item,index)=>(
           <li key={index}> {item}</li> 
           ))}  
        </ul>
@@ -22,6 +23,7 @@ function Image(props) {
       <p></p>
     </div>
     </div>
+    </>
   )
 }
 export default Image
